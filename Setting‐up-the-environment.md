@@ -37,12 +37,6 @@ Additionally, this workflow makes use of the `graph-concept-learner` packages th
 ```bash
 git clone <address_to_graph_concept-learner_package>
 ```
-If you want to run things on a cluster, you can scp the repo into your home directory in the remote server.
-
-```bash
-cd $HOME
-scp -r <path_to_local_graph_concept_learner_package> <path_to_$HOME_in_cluster>
-```
 
 Then proceed to install it.
 
@@ -53,9 +47,6 @@ pip install -r requirements.txt
 pip install -e .
 pre-commit install # In case you want to make commits and PRs
 ```
-
-TODO: erase this comment when the repo name is changed `graph-concept-learner`
-Note that `graph-concept-learner` also exists as `graph-concept-learner-pub`. You may have to adjust the above and below code correspondingly.
 
 ## Additional software
 You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. Zip file is the way to go if you want to install it in the cluster where brew is often not available. In your local machine...
