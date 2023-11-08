@@ -49,7 +49,10 @@ pre-commit install # In case you want to make commits and PRs
 ```
 
 ## Additional software
-You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. The zip file is the way to go if you want to install it in the cluster where brew is often not available. In your local machine...
+You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. The zip file is the way to go if you want to install it in the cluster (see [Cluster setup page](https://github.com/AI4SCR/graph-concept-learner/wiki/Cluster-setup)) where `brew` is often not available. 
+
+### Installing `q` in the cluster
+In your local machine...
 
 ```bash
 wget https://github.com/harelba/q/archive/refs/tags/v3.1.6.tar.gz
@@ -61,6 +64,7 @@ Unzip it and then
 scp -r q-3.1.6 <path_to_$HOME_in_cluster>
 ```
 
+### Installing `q` locally
 On the other hand, if you will only run things locally (not in the cluster) you can simply
 
 ```bash
