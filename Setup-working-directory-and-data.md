@@ -93,4 +93,4 @@ Download the Jackson dataset from [here](https://zenodo.org/records/4607374) (al
 
 All you need to do is place the data into the `<root>/raw_data/zipped/` directory. The workflow will then take care of unzipping the data (and placing it into the `<root>/raw_data/unzipped/` directory), and gathering it into a `SpatialOmics` object which will be placed in a folder that will be created by the workflow (`<root>/intermediate_data/so.pkl`).
 
-> If you wish to use a different dataset see the Costume dataset section (TODO: reference section)
+> If you wish to use a different dataset see the [Costume dataset](https://github.com/AI4SCR/graph-concept-learner/wiki/Costume-dataset) page
