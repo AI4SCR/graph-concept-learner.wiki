@@ -1,8 +1,8 @@
 This workflow allows users to train and compare different Graph Concept Learners (GCLs). Make sure you have:
 
-1. Setup the environment
-2. Setup the working directory and placed the raw data inside it
-3. Setup the configuration files
+1. [Set up the environment](https://github.com/AI4SCR/graph-concept-learner/wiki/Setting%E2%80%90up-the-environment)
+2. [Set up the working directory and place the raw data inside it](https://github.com/AI4SCR/graph-concept-learner/wiki/Setup-working-directory-and-data)
+3. [Setup the configuration files](https://github.com/AI4SCR/graph-concept-learner/wiki/Configuration-files)
 
 Once this is done run the following:
 
