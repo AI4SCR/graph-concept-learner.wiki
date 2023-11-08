@@ -35,7 +35,7 @@ pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -
 Additionally, this workflow makes use of the `graph-concept-learner` packages that is not available through pip or conda so you need to be installed "manually". Clone this repo.
 
 ```bash
-git clone <address_to_graph_concept-learner_package>
+git clone git@github.com:AI4SCR/graph-concept-learner.git
 ```
 
 Then proceed to install it.
@@ -49,7 +49,7 @@ pre-commit install # In case you want to make commits and PRs
 ```
 
 ## Additional software
-You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. Zip file is the way to go if you want to install it in the cluster where brew is often not available. In your local machine...
+You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. The zip file is the way to go if you want to install it in the cluster where brew is often not available. In your local machine...
 
 ```bash
 wget https://github.com/harelba/q/archive/refs/tags/v3.1.6.tar.gz
@@ -65,40 +65,4 @@ On the other hand, if you will only run things locally (not in the cluster) you 
 
 ```bash
 brew install harelba/q/q
-```
-
-> **The rest of the set-up is only for cluster use. Omit in case you want to run things in your local machine.**
-
-## Cluster setup
-### Your .bashrc
-
-You can run the workflow either on a cluster setup or on you local machine.
-For local runs no further configuration is required except for running the snakemake commands with the `--cores N` flag, where `N` is the number of cores you want to use on your local machine
-
-If you want to run the workflow on a cluster you need to configure the submission of the cluster runs in a profile.
-An example profile is provided in `$HOME/graph-concept-learner/workflows/profile`.  Adding the following to your `$HOME/.bashrc` will enable cluster execution:
-
-```bash
-export SNAKEMAKE_PROFILE=$HOME/graph-concept-learner/workflows/profile
-```
-
-### Adjust the workflow depending on the batch system of your cluster
-
-The workflow supports SLURM and LSF batch systems. Users must specify in `$HOME/graph-concept-learner/workflows/profile/config.yaml` which one will be used.
-
-For LSF in `$HOME/graph-concept-learner/workflows/profile/config.yaml`:
-
-```bash
-# Specify custom job submission wrapper
-cluster: "../scripts/LSF_cluster_job.py"
-```
-
-For SLURM:
-
-```bash
-# Specify custom job submission wrapper
-cluster: "../scripts/SLURM_cluster_job.py"
-
-# Specify custom job status command wrapper
-cluster-status: "../scripts/SLURM_cluster_status.py"
 ```
