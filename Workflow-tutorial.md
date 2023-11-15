@@ -18,7 +18,7 @@ snakemake -c 6 get_best_pretrain_models // TODO: must adjust this step/
 snakemake -c 6 train_all
 ```
 
-Depending on the size of the dataset, the type of graphs you are building, the number of models you are testing, and the computational resources you have available this might take from a few hours to more than a week.
+>Depending on the size of the dataset, the type of graphs you are building, the number of models you are testing, and the computational resources you have available this might take from a few hours to more than a week.
 
 One can also run specific parts of the workflow individually, which might be useful for debugging. To do so replace `<rule>` in the code below with one of the following.
 
@@ -36,4 +36,4 @@ cd <path_to_local_graph_concept_learner_package>/workflows
 snakemake <rule>
 ```
 
-Take a look at the `<path_to_local_graph_concept_learner_package>/workflows/rules` for additional rules which might be useful.
+Take a look at the `graph-concept-learner/workflows/rules` for additional rules that might be useful.
