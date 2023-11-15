@@ -1,1 +1,1 @@
-[Back to the main Workflow page >](https://github.com/AI4SCR/graph-concept-learner/wiki/Workflow-tutorial)
+[Back to the main Workflow page](https://github.com/AI4SCR/graph-concept-learner/wiki/Workflow-tutorial)
