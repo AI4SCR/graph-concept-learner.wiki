@@ -8,7 +8,7 @@ This workflow allows users to train and compare different Graph Concept Learners
 Once this is done run the following:
 
 ```bash
-snakemake -c all pretrain_all // This will prepossess and pretrains
+snakemake -c all pretrain_all // This will prepossess and pretrain
 ```
 
 TODO: Write instruction for the rest of the workflow. E.g
