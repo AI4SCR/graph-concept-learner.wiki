@@ -1,1 +1,1 @@
-Next Page > [Set up the environment](https://github.com/AI4SCR/graph-concept-learner/wiki/Setting%E2%80%90up-the-environment)
+Back to main Workflow page > [Set up the environment](https://github.com/AI4SCR/graph-concept-learner/wiki/Setting%E2%80%90up-the-environment)
