@@ -1,7 +1,6 @@
 🏠 [Home](https://github.com/AI4SCR/graph-concept-learner/wiki)
 ---
-🧭 [Workflow tutorial](https://github.com/AI4SCR/graph-concept-learner/wiki/Workflow-tutorial)
-
+1. 🧭 [Workflow tutorial](https://github.com/AI4SCR/graph-concept-learner/wiki/Workflow-tutorial)
 1. 🛠️ [Setting‐up the environment](https://github.com/AI4SCR/graph-concept-learner/wiki/Setting%E2%80%90up-the-environment)
    - [Cluster setup (optional)](https://github.com/AI4SCR/graph-concept-learner/wiki/Cluster-setup)
 2. 🗂️ [Setup working directory and data](https://github.com/AI4SCR/graph-concept-learner/wiki/Setup-working-directory-and-data)
