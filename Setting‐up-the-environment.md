@@ -1,4 +1,4 @@
-## Software
+## Dependencies
 Create a virtual environment with Python 3.8 and activate it. For example:
 
 ```bash
@@ -33,9 +33,10 @@ Otherwise this:
 pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-2.0.0+cpu.html
 ```
 
-Additionally, this workflow makes use of the `graph-concept-learner` packages that is not available through pip or conda so you need to be installed "manually". Clone this repo.
+## Graph Concept Learner package and workflow
 
 ```bash
+cd $HOME/<clone_here>
 git clone git@github.com:AI4SCR/graph-concept-learner.git
 ```
 
