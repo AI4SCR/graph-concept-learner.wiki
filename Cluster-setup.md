@@ -1,7 +1,7 @@
 ## Your .bashrc
 
 You can run the workflow either on a cluster setup or on you local machine.
-For local runs no further configuration is required except for running the snakemake commands with the `--cores N` flag, where `N` is the number of cores you want to use on your local machine
+For local runs no further configuration is required except for running the snakemake commands with the `--cores N` flag, where `N` is the number of cores you want to allocate. 
 
 If you want to run the workflow on a cluster you need to configure the submission of the cluster runs in a profile.
 An example profile is provided in `$HOME/graph-concept-learner/workflows/profile`.  Adding the following to your `$HOME/.bashrc` will enable cluster execution:
