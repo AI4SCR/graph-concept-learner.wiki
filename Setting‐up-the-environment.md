@@ -15,7 +15,7 @@ pip install mlflow
 pip3 install torch
 pip install torch_geometric
 pip install pre-commit
-pip install git+https://github.com/AI4SCR/ATHENA.git TODO: Until release this needs to be installed like this
+pip install git+https://github.com/AI4SCR/ATHENA.git  # TODO: Until release this needs to be installed like this
 pip install ai4scr-spatial-omics
 pip install snakemake
 ```
