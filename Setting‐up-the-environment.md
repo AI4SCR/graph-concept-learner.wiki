@@ -48,6 +48,3 @@ pip install -r requirements.txt
 pip install -e .
 pre-commit install # In case you want to make commits and PRs
 ```
-
-## Additional software
-You need to install `q` a CLT that is used to pre-process the Jackson dataset. It is only available through brew or as a zip file. The zip file is the way to go if you want to install it in the cluster (see [Cluster setup page](https://github.com/AI4SCR/graph-concept-learner/wiki/Cluster-setup)) where `brew` is often not available.
