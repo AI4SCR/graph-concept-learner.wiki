@@ -1,5 +1,5 @@
 ## Main configuration file
-`<path_to_local_graph_concept_learner_package>/graph-concept-learner/workflows/config/main_config.yaml` is the main configuration file for the workflow. It looks like this:
+`<your_path>/graph-concept-learner/workflows/config/main_config.yaml` is the main configuration file for the workflow. It looks like this:
 
 ```yaml
 # Config file defining the location of the data and other information. No / at the end of the path.
@@ -43,7 +43,7 @@ Several design choices are defined here and therefore users must modify this fil
 Once determined you can run the following command:
 
 ```bash
-cd <path_to_local_graph_concept_learner_package>/workflows
+cd <your_path>/graph-concept-learner/workflows
 snakemake -c 1 make_folder_structure
 ```
 
