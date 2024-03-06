@@ -6,18 +6,24 @@
 - [ ] [Setup the configuration files](https://github.com/AI4SCR/graph-concept-learner/wiki/Configuration-files)
 
 ### Running the Workflow
+>Depending on the size of the dataset, the type of graphs you are building, the number of models you are testing, and the computational resources you have available this might take from a few hours to essentially the end of times.
+
+First, make sure you are in the workflows directory:
+```shell
+cd <path_to_local_graph_concept_learner_package>/workflows
+```
+
+Then run the workflow with a single command. 
 ```bash
 snakemake -c all pretrain_all // This will prepossess and pretrain
 ```
 
-TODO: Write instruction for the rest of the workflow. E.g
+TODO: Write instructions for the rest of the workflow. E.g
 
 ```bash
 snakemake -c 6 get_best_pretrain_models // TODO: must adjust this step/
 snakemake -c 6 train_all
 ```
-
->Depending on the size of the dataset, the type of graphs you are building, the number of models you are testing, and the computational resources you have available this might take from a few hours to more than a week.
 
 One can also run specific parts of the workflow individually, which might be useful for debugging. To do so replace `<rule>` in the code below with one of the following.
 
@@ -31,7 +37,6 @@ One can also run specific parts of the workflow individually, which might be use
 - Train all models: `pretrain_all`
 
 ```bash
-cd <path_to_local_graph_concept_learner_package>/workflows
 snakemake <rule>
 ```
 
