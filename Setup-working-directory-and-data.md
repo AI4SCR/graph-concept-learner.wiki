@@ -39,9 +39,9 @@ Several design choices are defined here and therefore users must modify this fil
 
 1. the prediction target/task
 2. how you want to split the data (into different cohorts) and how many cross-validation splits you wish to create.
-3. the normalization strategy you which to use for the raw data
+3. the normalization strategy you wish to use
 4. what metrics are you interested in (checkpoints will be saved according to these metrics) and how often you wish to log them
-5. weather you will be logging to a remote server or locally
+5. whether you will be logging to a remote server or locally
 
 Once determined you can run the following command:
 
@@ -75,7 +75,7 @@ This will create the following folder structure with some example config files t
                         └── model_2.yaml
 ```
 
-The default config files provide the user with an easy way to get started, however depending on the dataset that will be used the `concept_configs` might not be compatible. Therefore they do not provide a fail safe minimal working example. For the Jackson dataset they are in deed a minimal working example.
+The default config files provide the user with an easy way to get started, however depending on the dataset that will be used the `concept_configs` might not be compatible. Therefore they do not provide a fail-safe minimal working example. For the Jackson dataset, they are in deed a minimal working example.
 
 ## The data
 
