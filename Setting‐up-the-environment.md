@@ -3,6 +3,7 @@ Create a virtual environment with Python 3.8 and activate it. For example:
 
 ```bash
 conda create -n gcl python=3.8 && conda activate gcl
+conda activate gcl
 ``` 
 
 Then install the following packages:
