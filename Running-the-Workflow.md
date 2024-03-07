@@ -19,7 +19,7 @@ cd <path_to_local_graph_concept_learner_package>/workflows
 snakemake -c n gen_pretrain_configs gen_train_configs
 ```
 
-3. Now we are all set torun the workflow with a single command. 
+3. Now we are all set. We can run the workflow with a single command. 
 ```bash
 snakemake -c n train_all
 ```
