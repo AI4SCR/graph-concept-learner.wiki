@@ -8,21 +8,20 @@
 ### Running the Workflow
 >Depending on the size of the dataset, the type of graphs you are building, the number of models you are testing, and the computational resources you have available this might take from a few hours to essentially the end of times.
 
-First, make sure you are in the workflows directory:
+1. First, make sure you are in the workflows directory:
 ```shell
 cd <path_to_local_graph_concept_learner_package>/workflows
 ```
 
-Then run the workflow with a single command. 
-```bash
-snakemake -c all pretrain_all // This will prepossess and pretrain
+2. Now, let's generate all of the pretrain and train configuration files
+> Replace `n` in the command below with the number of cores you wish to assign to the execution of the rule. When running in the cluster `-c n` can be omitted altogether. 
+```shell
+snakemake -c n gen_pretrain_configs gen_train_configs
 ```
 
-TODO: Write instructions for the rest of the workflow. E.g
-
+3. Now we are all set torun the workflow with a single command. 
 ```bash
-snakemake -c 6 get_best_pretrain_models // TODO: must adjust this step/
-snakemake -c 6 train_all
+snakemake -c n train_all
 ```
 
 One can also run specific parts of the workflow individually, which might be useful for debugging. To do so replace `<rule>` in the code below with one of the following.
@@ -37,7 +36,7 @@ One can also run specific parts of the workflow individually, which might be use
 - Train all models: `pretrain_all`
 
 ```bash
-snakemake <rule>
+snakemake -c n <rule>
 ```
 
 Take a look at the `graph-concept-learner/workflows/rules` for additional rules that might be useful.
