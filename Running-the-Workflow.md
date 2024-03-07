@@ -33,7 +33,7 @@ One can also run specific parts of the workflow individually, which might be use
 - Generates all concept graph datasets.: `gen_all_datasets`
 - Attribute graphs: `gen_all_attributed_graphs`
 - Pretrains all models: `pretrain_all`
-- Train all models: `pretrain_all`
+- Train all models: `train_all`
 
 ```bash
 snakemake -c n <rule>
