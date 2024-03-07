@@ -1,4 +1,4 @@
-This workflow allows users to train and compare different Graph Concept Learners (GCLs). Make sure you have:
+This workflow allows users to train and compare different Graph Concept Learners (GCLs). Make sure you:
 
 1. [Set up the environment](https://github.com/AI4SCR/graph-concept-learner/wiki/Setting%E2%80%90up-the-environment)
 2. [Set up for cluster execution](https://github.com/AI4SCR/graph-concept-learner/wiki/Cluster-setup) (optional)
